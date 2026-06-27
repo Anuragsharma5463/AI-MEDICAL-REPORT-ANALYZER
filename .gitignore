@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+env/
+uploads/*
+!uploads/.gitkeep
+models/*.joblib
+models/*.pkl
+medai.db
+.streamlit/secrets.toml
